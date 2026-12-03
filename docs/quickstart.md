@@ -10,7 +10,7 @@ read_time: true
 
 ## System Requirements
 
-To use this template, you will first need to have the following software installed on your system:
+To use this template, you need the following software installed on your system:
 
 - Node.js - Current version compatibility is specified in `package.json` under the `engines` field
 - npm - Bundled with Node.js installation
@@ -34,13 +34,13 @@ Once you have created your new project, navigate to the project directory in you
 npm install
 ```
 
-`npm install` will install all the dependencies required to test and run this project.
+`npm install` installs all the dependencies required to test and run this project.
 
 ### Project Structure
 
 Source code for your sketches should be placed in the `src/` directory.
 The `src/sketch.ts` file provided contains a simple p5.js program with a black background and a white circle.
-This file will be used as the entry point for webpack.
+webpack uses this file as its entry point.
 The webpack build configuration lives in `webpack.config.mjs`.
 
 Production and development builds are written to the `_dist/` directory, which is generated and not committed.
@@ -53,7 +53,7 @@ To run your sketch, navigate to the project directory in your terminal and run t
 npm run dev
 ```
 
-`npm run dev` will bundle the sketch in development mode, start a localhost development server (`127.0.0.1:8080`), and open a new browser window for the `index.html` file bundled with the compiled sketch.
+`npm run dev` bundles the sketch in development mode, starts a localhost development server (`127.0.0.1:8080`), and opens a new browser window for the `index.html` file bundled with the compiled sketch.
 Development server settings live alongside the build configuration in `webpack.config.mjs`, under the `devServer` object.
 
 ### Available npm Scripts
