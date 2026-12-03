@@ -3,7 +3,7 @@ title: 'Quickstart Guide'
 description: 'Quickstart guide for the p5.js TypeScript Template with webpack.'
 layout: 'custom-post'
 date: 2026-07-30
-modified_date: 2026-10-22
+modified_date: 2026-12-03
 toc: true
 read_time: true
 ---
@@ -58,9 +58,7 @@ Development server settings live alongside the build configuration in `webpack.c
 
 ### Available npm Scripts
 
-- `npm run lint:js` - lint repository files with `eslint.config.js.mjs`
-- `npm run lint:ts` - lint repository files with `eslint.config.ts.mjs`
-- `npm run lint:all` - run both lint configurations in sequence
+- `npm run lint` - lint repository files
 - `npm run build` - bundle the sketch source code and dependencies with `webpack` in production mode
 - `npm run build:dev` - bundle the sketch source code and dependencies with `webpack` in development mode
 - `npm run build:check` - run both build scripts in sequence
@@ -78,6 +76,4 @@ For additional information about the software and tools discussed in this guide,
 - [GitHub Docs - Creating a repository from a template](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template)
 - [Learn to Code with Brittni - Create and Clone a GitHub Repository](https://blwatkins.github.io/learn-to-code/git/github/create-and-clone-repo.html)
 
-### Unix Shell
-
-- [Learn to Code with Brittni - How to Execute a Unix Shell Command](https://blwatkins.github.io/learn-to-code/unix/commands.html#how-to-execute-a-unix-shell-command)
+<!-- TODO - Add link to How to Execute a Unix Shell Command guide -->
