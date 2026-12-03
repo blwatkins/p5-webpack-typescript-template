@@ -1,17 +1,14 @@
 # p5.js TypeScript Template with webpack
 
+## About
+
 A template project for using p5.js with TypeScript and webpack.
 
 ## Quickstart
 
 - [Quickstart Guide](https://blwatkins.github.io/p5-webpack-typescript-template/quickstart.html)
 
-## License
-
-The source code of this project is licensed under the [MIT License](https://opensource.org/license/mit).
-The full text of the license is included with the project source code.
-
-## Project Links and Status Badges
+## Repo Status Badges
 
 ### [GitHub](https://github.com/blwatkins/p5-webpack-typescript-template)
 
@@ -31,7 +28,7 @@ The full text of the license is included with the project source code.
 ![npm Validate](https://github.com/blwatkins/p5-webpack-typescript-template/actions/workflows/npm-validate.yml/badge.svg)
 ![Deploy GitHub Pages with Jekyll](https://github.com/blwatkins/p5-webpack-typescript-template/actions/workflows/gh-pages-jekyll.yml/badge.svg)
 
-## Sources and Technical Notes
+## Technical Notes
 
 - [Resources and References](https://blwatkins.github.io/p5-webpack-typescript-template/resources-and-references.html)
 
@@ -48,7 +45,7 @@ This favicon was generated using the following graphics from Twitter Twemoji:
 - Graphics Source: https://github.com/twitter/twemoji/blob/master/assets/svg/1f3a8.svg
 - Graphics License: CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
-## Thank Yous
+## Thank You
 
 A huge thank you to all the open source contributors who have made this project possible by creating and maintaining the libraries and tools used in this project, and to the open source community for fostering collaboration and innovation.
 
@@ -58,6 +55,6 @@ Thank you for giving me the tools, resources, opportunities, support, and inspir
 An extra thank you to [The Processing Foundation](https://processingfoundation.org/) and all the developers and contributors who have made [Processing](https://processing.org/) and [p5.js](https://p5js.org/) what they are today.
 This project would not exist without you.
 
-----
+---
 
-Copyright &copy; 2023-2026 Brittni Watkins. All rights reserved.
+Copyright &copy; 2023-2026 Brittni Watkins.

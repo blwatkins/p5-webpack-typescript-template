@@ -24,6 +24,13 @@ import p5 from 'p5';
 
 import '../assets/css/sketch.css';
 
+/**
+ * Initializes the sketch and p5 context.
+ *
+ * @param {p5} ctx
+ *
+ * @returns {void}
+ */
 function sketch(ctx: p5): void {
     ctx.setup = (): void => {
         ctx.createCanvas(720, 720);

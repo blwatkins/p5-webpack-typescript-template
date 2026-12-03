@@ -1,9 +1,10 @@
 ---
-title: "p5.js TypeScript Template with webpack"
-layout: page
+title: 'p5.js TypeScript Template with webpack'
+description: 'A template project for using p5.js with TypeScript and webpack.'
+layout: 'page'
 ---
 
-## About This Project
+## About
 
 A template project for using p5.js with TypeScript and webpack.
 
@@ -11,12 +12,7 @@ A template project for using p5.js with TypeScript and webpack.
 
 - [Quickstart Guide](./quickstart.md)
 
-## License
-
-The source code of this project is licensed under the [MIT License](https://opensource.org/license/mit).
-The full text of the license is included with the project source code.
-
-## Project Links and Status Badges
+## Repo Status Badges
 
 ### [GitHub](https://github.com/blwatkins/p5-webpack-typescript-template)
 
@@ -36,7 +32,7 @@ The full text of the license is included with the project source code.
 ![npm Validate](https://github.com/blwatkins/p5-webpack-typescript-template/actions/workflows/npm-validate.yml/badge.svg)
 ![Deploy GitHub Pages with Jekyll](https://github.com/blwatkins/p5-webpack-typescript-template/actions/workflows/gh-pages-jekyll.yml/badge.svg)
 
-## Sources and Technical Notes
+## Technical Notes
 
 - [Resources and References](./resources-and-references.md)
 
@@ -53,7 +49,7 @@ This favicon was generated using the following graphics from Twitter Twemoji:
 - Graphics Source: https://github.com/twitter/twemoji/blob/master/assets/svg/1f3a8.svg
 - Graphics License: CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
-## Thank Yous
+## Thank You
 
 A huge thank you to all the open source contributors who have made this project possible by creating and maintaining the libraries and tools used in this project, and to the open source community for fostering collaboration and innovation.
 
