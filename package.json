@@ -18,7 +18,7 @@
     "validate": "npm run lint && npm run build:check"
   },
   "dependencies": {
-    "p5": "^2.3.4"
+    "p5": "^2.4.0"
   },
   "devDependencies": {
     "@blwatkins/eslint-config": "^0.1.0",
@@ -27,8 +27,8 @@
     "mini-css-extract-plugin": "^2.10.2",
     "ts-loader": "^9.6.2",
     "typescript": "^6.0.3",
-    "webpack": "^5.112.2",
-    "webpack-cli": "^7.2.3",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.1",
     "webpack-dev-server": "^6.1.0"
   }
 }
