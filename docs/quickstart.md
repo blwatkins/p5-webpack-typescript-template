@@ -1,13 +1,11 @@
 ---
-title: "Quickstart Guide"
-layout: custom-post
-author:
-  - Brittni Watkins
+title: 'Quickstart Guide'
+description: 'Quickstart guide for the p5.js TypeScript Template with webpack.'
+layout: 'custom-post'
 date: 2026-07-30
 modified_date: 2026-10-22
 toc: true
 read_time: true
-description: "Quickstart guide for the p5.js TypeScript Template with webpack."
 ---
 
 ## System Requirements
