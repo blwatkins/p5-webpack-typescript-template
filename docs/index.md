@@ -12,11 +12,6 @@ A template project for using p5.js with TypeScript and webpack.
 
 - [Quickstart Guide](./quickstart.md)
 
-## License
-
-The source code of this project is licensed under the [MIT License](https://opensource.org/license/mit).
-The full text of the license is included with the project source code.
-
 ## Repo Status Badges
 
 ### [GitHub](https://github.com/blwatkins/p5-webpack-typescript-template)
@@ -37,7 +32,7 @@ The full text of the license is included with the project source code.
 ![npm Validate](https://github.com/blwatkins/p5-webpack-typescript-template/actions/workflows/npm-validate.yml/badge.svg)
 ![Deploy GitHub Pages with Jekyll](https://github.com/blwatkins/p5-webpack-typescript-template/actions/workflows/gh-pages-jekyll.yml/badge.svg)
 
-## Sources and Technical Notes
+## Technical Notes
 
 - [Resources and References](./resources-and-references.md)
 
