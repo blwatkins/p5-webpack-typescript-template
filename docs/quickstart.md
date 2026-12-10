@@ -3,7 +3,7 @@ title: 'Quickstart Guide'
 description: 'Quickstart guide for the p5.js TypeScript Template with webpack.'
 layout: 'custom-post'
 date: 2026-07-30
-modified_date: 2026-12-03
+modified_date: 2026-12-10
 toc: true
 read_time: true
 ---
@@ -12,7 +12,7 @@ read_time: true
 
 To use this template, you need the following software installed on your system:
 
-- Node.js - Current version compatibility is specified in `package.json` under the `engines` field
+- Node.js - The `engines` field in `package.json` lists the supported versions
 - npm - Bundled with Node.js installation
 - Text editor or IDE of your choice - Visual Studio Code and WebStorm are two popular options for TypeScript development. For a pared down developer experience, you can use a text editor like Sublime Text.
 - Web browser of your choice for testing and running your sketches
@@ -22,7 +22,7 @@ To use this template, you need the following software installed on your system:
 ### Creating a New Project
 
 To create a new project from this template, you can use the GitHub "Use this template" feature to create a new repository based on this template.
-Once your new repository is created, you can clone it to your local machine.
+Once you create your new repository, you can clone it to your local machine.
 
 Alternatively, you can download the template source code as a ZIP file and extract it to your desired location.
 
@@ -38,12 +38,12 @@ npm install
 
 ### Project Structure
 
-Source code for your sketches should be placed in the `src/` directory.
+Place the source code for your sketches in the `src/` directory.
 The `src/sketch.ts` file provided contains a simple p5.js program with a black background and a white circle.
 webpack uses this file as its entry point.
 The webpack build configuration lives in `webpack.config.mjs`.
 
-Production and development builds are written to the `_dist/` directory, which is generated and not committed.
+webpack writes production and development builds to the `_dist/` directory, which git ignores.
 
 ### Running the Sketch on a localhost Development Server
 
@@ -64,7 +64,7 @@ Development server settings live alongside the build configuration in `webpack.c
 - `npm run build:check` - run both build scripts in sequence
 - `npm run preview` - bundle the sketch in production mode, start a localhost development server, and open a new browser window
 - `npm run dev` - bundle the sketch in development mode, start a localhost development server, and open a new browser window
-- `npm run test` - placeholder for a future test runner; the template ships none, and the script exits with an error until one is added
+- `npm run test` - placeholder for a future test runner; the template ships none, and the script exits with an error until you add one
 - `npm run validate` - run lint and build checks in sequence
 
 ## Resources and References
