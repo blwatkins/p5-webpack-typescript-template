@@ -13,8 +13,6 @@ plugins:
   - 'jekyll-titles-from-headings'
   - 'jekyll-toc'
 
-# valid social icon names can be found at https://fontawesome.com/search?ic=brands
-
 minima:
   skin: 'auto'
   hide_site_feed_link: true
@@ -49,7 +47,6 @@ minima:
       icon_pack: 'brands'
       url: 'https://ko-fi.com/brittniwatkins'
   nav_pages:
-    - 'index.md'
     - 'quickstart.md'
 
 title: 'p5.js TypeScript Template with webpack'
