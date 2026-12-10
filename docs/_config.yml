@@ -13,8 +13,6 @@ plugins:
   - 'jekyll-titles-from-headings'
   - 'jekyll-toc'
 
-# valid social icon names can be found at https://fontawesome.com/search?ic=brands
-
 minima:
   skin: 'auto'
   hide_site_feed_link: true
