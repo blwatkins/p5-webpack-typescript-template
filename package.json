@@ -21,14 +21,14 @@
     "p5": "^2.4.0"
   },
   "devDependencies": {
-    "@blwatkins/eslint-config": "^0.1.0",
+    "@blwatkins/eslint-config": "^0.1.2",
     "css-loader": "^7.1.5",
     "html-webpack-plugin": "^5.6.8",
     "mini-css-extract-plugin": "^2.10.2",
     "ts-loader": "^9.6.2",
     "typescript": "^6.0.3",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.2",
     "webpack-cli": "^7.3.3",
-    "webpack-dev-server": "^6.2.1"
+    "webpack-dev-server": "^6.4.1"
   }
 }
