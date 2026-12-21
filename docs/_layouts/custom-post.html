@@ -1,6 +1,7 @@
 ---
 layout: 'base'
 ---
+{%- include general-style.html -%}
 <article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
     <header id="post-header" class="post-header">
         <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
@@ -43,8 +44,7 @@ layout: 'base'
         {%- if page.toc -%}
         <h2 id="table-of-contents">Table of Contents</h2>
         {{ content | toc }}
-        <hr/>
-        <p><a href="#post-header">Back to top.</a></p>
+        {%- include back-to-top.html -%}
         {%- else -%}
         {{ content }}
         {%- endif -%}
